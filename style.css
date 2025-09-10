@@ -1,0 +1,70 @@
+
+*{
+/* overflow-x: hidden; */
+}
+body{
+
+    background: #000;
+    color: aliceblue;
+
+    
+}
+#main{
+ overflow-x: hidden;
+}
+
+.dom_containor{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    text-align: center;
+    width:1300px ;
+    margin: auto;
+    margin-top: 1.5rem;
+   
+
+}
+
+.hover_effect .img{
+
+    width: 200px;
+    height: 280px;
+    border-radius: 10px;
+    border: 1px solid  yellow;
+      transition: 0.7s ease;
+      transform: translateZ(0);
+}
+.hover_effect{
+
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width: 300px;
+    height: 350px;
+    overflow: hidden;
+    transition: 0.7s ease;
+}
+
+.hover_effect:hover .img {
+  transform: scale(1.1) translateZ(50px);
+}
+
+h5{
+
+    font-size:20px ;
+}
+
+.main{
+
+    max-width: 280px;
+    text-align: center;
+}
+
+button{
+
+    font-weight: bold !important;
+}
